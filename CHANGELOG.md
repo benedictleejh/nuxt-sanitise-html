@@ -1,3 +1,11 @@
+## v1.1.6
+
+[compare changes](https://github.com/benedictleejh/nuxt-sanitise-html/compare/v1.1.5...v1.1.6)
+
+### 🏡 Chore
+
+- **release:** V1.1.5 [skip ci] ([bec6982](https://github.com/benedictleejh/nuxt-sanitise-html/commit/bec6982))
+
 ## v1.1.5
 
 [compare changes](https://github.com/benedictleejh/nuxt-sanitise-html/compare/v1.1.4...v1.1.5)
